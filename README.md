@@ -1,4 +1,4 @@
-# ALTO AI Labs — Duchess Program
+# ALTO AI Labs - Duchess Program
 
 **Process intelligence research by Morcrane Studios LLC**
 
