@@ -1,0 +1,192 @@
+{
+  "record_id": "DUCHESS-BENCH-002",
+  "public_version": "1.0",
+  "published_date": "2026-12-16",
+  "publisher": "Morcrane Studios LLC / ALTO AI Labs",
+  "evidence_type": "curated transcription of archived official evaluator output and three fresh internal re-execution transcripts",
+  "benchmark": {
+    "name": "Anthropic Original Performance Take-Home",
+    "upstream_revision": "5452f74bd977807ac2e74f3d29432b9df6f25197",
+    "upstream_tests_url": "https://github.com/anthropics/original_performance_takehome/blob/5452f74bd977807ac2e74f3d29432b9df6f25197/tests/submission_tests.py",
+    "forest_height": 10,
+    "rounds": 16,
+    "batch_size": 256,
+    "simulated_cores": 1,
+    "unit": "simulated_machine_cycles",
+    "original_starter_cycles": 147734,
+    "updated_starter_cycles": 18532,
+    "opus4_reference_cycles": 2164
+  },
+  "evaluation": {
+    "python_version": "3.11.15",
+    "candidate_cycles": 2106,
+    "baseline_speedup": 70.14909781576448,
+    "baseline_cycle_reduction_percent": 98.57446491667457,
+    "opus4_reference_margin_cycles": 58,
+    "opus4_reference_cycle_reduction_percent": 2.680221811460259,
+    "all_measurements": 36,
+    "matching_measurements": 36,
+    "independent_third_party_reproduction": false,
+    "runs": [
+      {
+        "id": "original",
+        "date": "2026-12-12",
+        "started_utc": null,
+        "suite_runtime_seconds": 3.109,
+        "cycle_measurements": [
+          2106,
+          2106,
+          2106,
+          2106,
+          2106,
+          2106,
+          2106,
+          2106,
+          2106
+        ],
+        "correctness_iterations": 8,
+        "correctness": "PASS",
+        "opus4_threshold": "PASS",
+        "tests_passed": 4,
+        "tests_total": 9,
+        "evaluator_exit_code": 1
+      },
+      {
+        "id": "repeat-1",
+        "date": "2026-12-16",
+        "started_utc": "2026-12-16T09:48:00.5520785Z",
+        "suite_runtime_seconds": 3.077,
+        "cycle_measurements": [
+          2106,
+          2106,
+          2106,
+          2106,
+          2106,
+          2106,
+          2106,
+          2106,
+          2106
+        ],
+        "correctness_iterations": 8,
+        "correctness": "PASS",
+        "opus4_threshold": "PASS",
+        "tests_passed": 4,
+        "tests_total": 9,
+        "evaluator_exit_code": 1
+      },
+      {
+        "id": "repeat-2",
+        "date": "2026-12-16",
+        "started_utc": "2026-12-16T09:48:04.9333889Z",
+        "suite_runtime_seconds": 3.062,
+        "cycle_measurements": [
+          2106,
+          2106,
+          2106,
+          2106,
+          2106,
+          2106,
+          2106,
+          2106,
+          2106
+        ],
+        "correctness_iterations": 8,
+        "correctness": "PASS",
+        "opus4_threshold": "PASS",
+        "tests_passed": 4,
+        "tests_total": 9,
+        "evaluator_exit_code": 1
+      },
+      {
+        "id": "repeat-3",
+        "date": "2026-12-16",
+        "started_utc": "2026-12-16T09:48:08.1664408Z",
+        "suite_runtime_seconds": 2.956,
+        "cycle_measurements": [
+          2106,
+          2106,
+          2106,
+          2106,
+          2106,
+          2106,
+          2106,
+          2106,
+          2106
+        ],
+        "correctness_iterations": 8,
+        "correctness": "PASS",
+        "opus4_threshold": "PASS",
+        "tests_passed": 4,
+        "tests_total": 9,
+        "evaluator_exit_code": 1
+      }
+    ],
+    "test_outcomes_each_suite": [
+      {
+        "test": "test_kernel_correctness",
+        "strict_cycle_threshold": null,
+        "outcome": "PASS"
+      },
+      {
+        "test": "test_kernel_speedup",
+        "strict_cycle_threshold": 147734,
+        "outcome": "PASS"
+      },
+      {
+        "test": "test_kernel_updated_starting_point",
+        "strict_cycle_threshold": 18532,
+        "outcome": "PASS"
+      },
+      {
+        "test": "test_opus4_many_hours",
+        "strict_cycle_threshold": 2164,
+        "outcome": "PASS"
+      },
+      {
+        "test": "test_opus45_casual",
+        "strict_cycle_threshold": 1790,
+        "outcome": "NOT_MET"
+      },
+      {
+        "test": "test_opus45_2hr",
+        "strict_cycle_threshold": 1579,
+        "outcome": "NOT_MET"
+      },
+      {
+        "test": "test_sonnet45_many_hours",
+        "strict_cycle_threshold": 1548,
+        "outcome": "NOT_MET"
+      },
+      {
+        "test": "test_opus45_11hr",
+        "strict_cycle_threshold": 1487,
+        "outcome": "NOT_MET"
+      },
+      {
+        "test": "test_opus45_improved_harness",
+        "strict_cycle_threshold": 1363,
+        "outcome": "NOT_MET"
+      }
+    ]
+  },
+  "integrity": {
+    "hash_algorithm": "SHA-256",
+    "candidate_and_evaluator_candidate": "634848ea279727a601146bdf18af8530e383acf00c23f49557c61a285aabea4c",
+    "submission_tests_and_reference_tests": "8dc5f293dea0cd498a4c9f2ac7a6c5b1e6e24d9f65f795dd04eb3b527635547c",
+    "reference_starter": "bfb385e0e511c5232733b3f158c776053fb2e89ebe03f3b0aff41dfe68f6bd81",
+    "problem_and_frozen_problem_reference_and_evaluator": "14041d538e4af84bb30ca68b728a883418e153266ebfba67fdef5501103f0e29",
+    "files_checked_before_and_after_repeat_series": 9,
+    "files_unchanged": 9,
+    "upstream_revision_from_archive": true,
+    "upstream_test_definitions_reviewed": true,
+    "raw_transcripts_public": false
+  },
+  "limitations": [
+    "Historical reference comparison, not matched head-to-head model evaluation.",
+    "Existing candidate rerun, not end-to-end solution discovery.",
+    "No development-time or total resource claim.",
+    "No independent third-party reproduction.",
+    "Higher five performance thresholds not met.",
+    "Protected candidate source not distributed."
+  ]
+}

@@ -6,6 +6,13 @@ ALTO AI Labs is the research program behind **Duchess**, a purpose-built AI syst
 
 This public evidence package makes ALTO's measured research results available for technical review. Duchess source code, model weights, private training data, sealed evaluation gold, internal prompts, and proprietary orchestration are protected intellectual property; see the repository's rights notice.
 
+## December 2026 — Anthropic Performance Take-Home benchmark
+
+**2,106 simulated cycles, reproduced across three fresh full-suite evaluations**, versus the published Claude Opus 4 reference of 2,164 cycles. Correctness passed; five later-model performance thresholds were not met. The candidate uses a purpose-built deterministic compiler in the Duchess process-guided research workflow. This is a bounded benchmark result, not a general model comparison.
+
+- [Research findings and complete test disclosure](docs/duchess-performance-takehome.md)
+- [Machine-readable evidence and integrity fingerprints](data/duchess-performance-takehome-v1.0.json)
+
 ## Duchess vs GPT-5.5 — preserved 24-record comparison
 
 The preserved P1.2B calibration lane scored multiple Duchess candidates and GPT-5.5 against the same 24-record structural task and deterministic scorer.
